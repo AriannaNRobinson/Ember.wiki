@@ -1,7 +1,7 @@
 # Users
 * C: As a new user, I'd like to be able to sign up for an account so that I can access the site.
 * R: As a current user, I want to be able to see that I'm logged in, and others' chants and remarks.
-* U: As a current user, I want to be able to make changes to my profile.
+* U: As a current user, I want to be able to make changes to my profile (my cave page).
 
 # Posts (Chants)
 ### As a current logged in user...
